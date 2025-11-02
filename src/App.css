@@ -1,0 +1,80 @@
+/* virtual-partner-frontend/src/App.css */
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f0f2f5;
+}
+
+.chat-interface {
+  max-width: 600px;
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.chat-header {
+  padding: 15px;
+  background-color: #008069; /* WhatsApp Green */
+  color: white;
+  text-align: center;
+}
+
+.message-list-container {
+  flex-grow: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 18px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.user {
+  background-color: #dcf8c6; /* Light green */
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+.partner {
+  background-color: #ffffff; /* White/Light gray */
+  align-self: flex-start;
+  border: 1px solid #e1e1e1;
+}
+
+.typing-indicator {
+  padding: 5px 12px;
+  color: #888;
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+.chat-input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input-area input {
+  flex-grow: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+}
+
+.chat-input-area button {
+  border: none;
+  background-color: #008069;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
